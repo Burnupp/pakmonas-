@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pak Monas | Personal Branding & Profil Bupati Simeulue</title>
+  <meta name="description" content="Website resmi personal branding Pak Monas, Bupati Simeulue. Informasi profil, visi misi, program prioritas, galeri kegiatan, dan kanal aspirasi masyarakat." />
+  <style>
+    :root {
+      --primary: #0b4da2;
+      --primary-dark: #07336e;
+      --primary-light: #e8f1fc;
+      --accent: #1d74f5;
+      --bg: #f4f8fd;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: rgba(11, 77, 162, 0.14);
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(11, 77, 162, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #eef5ff 0%, #ffffff 45%, #f4f8fd 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--primary-dark);
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(11, 77, 162, 0.24);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--primary-light);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--primary-light);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1.15;
+      color: var(--primary-dark);
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-card strong {
+      display: block;
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+
+    .stat-card span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Slot Foto Utama Bupati */
+    .photo-frame {
+      background: linear-gradient(145deg, #ffffff, #e8f1fc);
+      border: 2px dashed rgba(11, 77, 162, 0.35);
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .photo-box {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #dbeafe 0%, #bfdbfe 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      color: var(--primary-dark);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    .photo-placeholder-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      display: grid;
+      place-items: center;
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .photo-caption {
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Section General */
+    section {
+      padding: 56px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 36px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+    }
+
+    /* Bento Grid Profil & Visi Misi */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-wide {
+      grid-column: span 2;
+    }
+
+    .card h3 {
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    /* Program Prioritas */
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .program-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    /* Galeri Foto Placeholder */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-thumb {
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(135deg, #dbeafe, #eff6ff);
+      border-bottom: 1px dashed rgba(11, 77, 162, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .gallery-body {
+      padding: 16px;
+    }
+
+    .gallery-body small {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .gallery-body h4 {
+      margin: 4px 0 6px;
+      color: var(--primary-dark);
+    }
+
+    /* Form Aspirasi */
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: var(--primary-dark);
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #f8fbff;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: 2px solid var(--accent);
+      background: #fff;
+    }
+
+    .alert-success {
+      display: none;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 10px;
+      background: #dcfce7;
+      color: #166534;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      background: var(--primary-dark);
+      color: rgba(255, 255, 255, 0.88);
+      padding: 36px 0;
+      margin-top: 40px;
+    }
+
+    .footer-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.92rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid,
+      .bento-grid,
+      .contact-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .card-wide {
+        grid-column: span 1;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 18px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigasi -->
+  <header>
+    <div class="container nav">
+      <a href="#beranda" class="brand">
+        <span class="brand-badge">PM</span>
+        <span>Pak Monas</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">Menu</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil & Visi</a>
+        <a href="#program">Program</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#aspirasi" class="btn btn-primary">Kirim Aspirasi</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="beranda">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Publik Figur &bull; Bupati Simeulue</span>
+          <h1 id="heroTitle">Pak Monas</h1>
+          <p class="hero-subtitle" id="heroSubtitle">
+            [Placeholder Tagline Kepemimpinan: Bersama Membangun Simeulue yang Maju, Sejahtera, Berdaya Saing, dan Berkelanjutan.]
+          </p>
+          <div class="hero-actions">
+            <a href="#profil" class="btn btn-primary">Lihat Profil Lengkap</a>
+            <a href="#galeri" class="btn btn-outline">Dokumentasi Kegiatan</a>
+          </div>
+          <div class="hero-stats" id="heroStats"></div>
+        </div>
+
+        <!-- Tempat Foto Resmi Bupati -->
+        <div class="photo-frame">
+          <div class="photo-box" id="bupatiPhotoBox">
+            <div class="photo-placeholder-icon">👤</div>
+            <strong>[Slot Foto Resmi Bupati]</strong>
+            <p style="font-size:0.86rem; margin-top:6px;">
+              Rekomendasi ukuran: 800 &times; 1000 px (rasio 4:5).<br>
+              Ganti URL gambar pada variabel <code>SITE_DATA.fotoUtama</code> di bawah kode.
+            </p>
+          </div>
+          <p class="photo-caption">
+            <strong>Pak Monas</strong> &mdash; Bupati Simeulue [Periode 2025&ndash;2030 / Placeholder]
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profil & Visi Misi -->
+    <section id="profil">
+      <div class="container">
+        <div class="section-head">
+          <h2>Profil, Visi & Misi</h2>
+          <p>Ringkasan biodata singkat, rekam jejak, serta arah pembangunan Kabupaten Simeulue.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="card card-wide">
+            <h3>Tentang Pak Monas</h3>
+            <p id="bioText">
+              [Placeholder Biografi: Tuliskan profil lengkap Pak Monas di sini, mulai dari latar belakang keluarga, riwayat pendidikan, pengalaman organisasi/pengabdian, hingga komitmen beliau dalam memajukan Kabupaten Simeulue.]
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Data Singkat</h3>
+            <ul id="quickBioList"></ul>
+          </article>
+
+          <article class="card">
+            <h3>Visi Utama</h3>
+            <p id="visiText">
+              [Placeholder Visi: Mewujudkan Kabupaten Simeulue yang bermartabat, maju secara ekonomi maritim, berdaya saing, serta ramah investasi dan pariwisata.]
+            </p>
+          </article>
+
+          <article class="card card-wide">
+            <h3>Misi & Arah Kebijakan</h3>
+            <ul id="misiList"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Prioritas -->
+    <section id="program">
+      <div class="container">
+        <div class="section-head">
+          <h2>Program Prioritas</h2>
+          <p>Fokus kerja strategis yang dapat Anda sesuaikan dengan agenda resmi pemerintahan daerah.</p>
+        </div>
+        <div class="program-grid" id="programGrid"></div>
+      </div>
+    </section>
+
+    <!-- Galeri Dokumentasi -->
+    <section id="galeri">
+      <div class="container">
+        <div class="section-head">
+          <h2>Galeri Foto & Kegiatan</h2>
+          <p>Placeholder dokumentasi kunjungan kerja, dialog masyarakat, dan agenda resmi Bupati Simeulue.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Kanal Aspirasi & Kontak -->
+    <section id="aspirasi">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kanal Aspirasi Masyarakat</h2>
+          <p>Sampaikan saran, masukan, atau undangan kegiatan melalui formulir berikut.</p>
+        </div>
+
+        <div class="contact-wrap">
+          <div class="card">
+            <h3>Informasi & Media Sosial Resmi</h3>
+            <p style="margin-bottom:14px;">[Placeholder alamat kantor atau pusat informasi resmi.]</p>
+            <ul id="contactList"></ul>
+          </div>
+
+          <div class="card">
+            <h3>Kirim Pesan / Aspirasi</h3>
+            <form id="aspirasiForm">
+              <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required />
+              </div>
+              <div class="form-group">
+                <label for="kategori">Kategori</label>
+                <select id="kategori">
+                  <option value="Aspirasi Pembangunan">Aspirasi Pembangunan</option>
+                  <option value="Undangan Kegiatan">Undangan Kegiatan</option>
+                  <option value="Media & Publikasi">Media & Publikasi</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pesan">Isi Pesan</label>
+                <textarea id="pesan" rows="4" placeholder="Tuliskan aspirasi atau pesan Anda..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Kirim Aspirasi</button>
+              <div class="alert-success" id="formSuccess">
+                Terima kasih! Pesan simulasi berhasil diterima. Anda dapat menghubungkan form ini ke WhatsApp atau email resmi.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-flex">
+      <div>
+        <strong>Pak Monas &mdash; Bupati Simeulue</strong><br>
+        <span>&copy; <span id="yearNow"></span> Website Personal Branding Resmi (Template Placeholder).</span>
+      </div>
+      <div>
+        <a href="#beranda" style="text-decoration:underline;">Kembali ke Atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Data Placeholder Mudah Diedit -->
+  <script>
+    const SITE_DATA = {
+      // Ganti string kosong "" dengan nama file foto Anda di GitHub, misal: "foto-bupati.jpg"
+      fotoUtama: "",
+      namaLengkap: "Pak Monas",
+      jabatan: "Bupati Simeulue",
+      stats: [
+        { angka: "[10+]", label: "Tahun Pengabdian" },
+        { angka: "[10]", label: "Kecamatan Terlayani" },
+        { angka: "[4]", label: "Pilar Program Utama" }
+      ],
+      quickBio: [
+        "Nama: [Nama Lengkap & Gelar]",
+        "Jabatan: Bupati Simeulue",
+        "Domisili: Simeulue, Aceh",
+        "Fokus: [Maritim, Infrastruktur, Pendidikan]"
+      ],
+      misi: [
+        "[Placeholder Misi 1: Meningkatkan kualitas pelayanan publik yang transparan dan cepat.]",
+        "[Placeholder Misi 2: Memperkuat konektivitas dan infrastruktur antar kecamatan.]",
+        "[Placeholder Misi 3: Mengembangkan potensi perikanan, pertanian, dan pariwisata Simeulue.]",
+        "[Placeholder Misi 4: Mendorong kualitas pendidikan, kesehatan, dan kesejahteraan masyarakat.]"
+      ],
+      programs: [
+        {
+          tag: "Infrastruktur",
+          judul: "[Program Jalan & Konektivitas]",
+          deskripsi: "Placeholder deskripsi peningkatan akses jalan, pelabuhan, dan fasilitas umum."
+        },
+        {
+          tag: "Ekonomi",
+          judul: "[Penguatan UMKM & Maritim]",
+          deskripsi: "Placeholder dukungan bagi nelayan, petani, dan pelaku usaha lokal."
+        },
+        {
+          tag: "Pendidikan",
+          judul: "[SDM Unggul Simeulue]",
+          deskripsi: "Placeholder program beasiswa, pelatihan vokasi, dan fasilitas sekolah."
+        },
+        {
+          tag: "Pariwisata",
+          judul: "[Promosi Wisata Bahari]",
+          deskripsi: "Placeholder pengembangan destinasi unggulan dan event daerah."
+        }
+      ],
+      galeri: [
+        { tanggal: "[DD/MM/YYYY]", judul: "Kunjungan Kerja Lapangan", ket: "Slot Foto 1 (16:10)" },
+        { tanggal: "[DD/MM/YYYY]", judul: "Dialog Bersama Masyarakat", ket: "Slot Foto 2 (16:10)" },
+        { tanggal: "[DD/MM/YYYY]", judul: "Agenda Resmi Pemerintahan", ket: "Slot Foto 3 (16:10)" }
+      ],
+      kontak: [
+        "Alamat Kantor: [Placeholder Alamat Kantor Bupati Simeulue]",
+        "Email Resmi: [email@contoh-domain.go.id]",
+        "Instagram: [@placeholder_akun]",
+        "WhatsApp Layanan: [08xx-xxxx-xxxx]"
+      ]
+    };
+
+    // Render Foto Utama jika URL diisi
+    if (SITE_DATA.fotoUtama) {
+      const box = document.getElementById("bupatiPhotoBox");
+      box.innerHTML = `<img src="${SITE_DATA.fotoUtama}" alt="${SITE_DATA.namaLengkap} - ${SITE_DATA.jabatan}" />`;
+    }
+
+    // Render Stats
+    document.getElementById("heroStats").innerHTML = SITE_DATA.stats
+      .map(s => `<div class="stat-card"><strong>${s.angka}</strong><span>${s.label}</span></div>`)
+      .join("");
+
+    // Render List Helper
+    const renderList = (id, items) => {
+      document.getElementById(id).innerHTML = items.map(i => `<li>${i}</li>`).join("");
+    };
+    renderList("quickBioList", SITE_DATA.quickBio);
+    renderList("misiList", SITE_DATA.misi);
+    renderList("contactList", SITE_DATA.kontak);
+
+    // Render Program
+    document.getElementById("programGrid").innerHTML = SITE_DATA.programs
+      .map(p => `
+        <article class="card">
+          <span class="program-tag">${p.tag}</span>
+          <h3>${p.judul}</h3>
+          <p>${p.deskripsi}</p>
+        </article>
+      `).join("");
+
+    // Render Galeri
+    document.getElementById("galleryGrid").innerHTML = SITE_DATA.galeri
+      .map(g => `
+        <article class="gallery-item">
+          <div class="gallery-thumb">📷 [${g.ket}]</div>
+          <div class="gallery-body">
+            <small>${g.tanggal}</small>
+            <h4>${g.judul}</h4>
+          </div>
+        </article>
+      `).join("");
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navLinks.classList.remove("open")));
+
+    // Form Simulasi
+    document.getElementById("aspirasiForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("formSuccess").style.display = "block";
+      e.target.reset();
+    });
+
+    // Tahun Otomatis
+    document.getElementById("yearNow").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
