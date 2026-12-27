@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pak Monas | Personal Branding & Profil Bupati Simeulue</title>
+  <meta name="description" content="Website resmi personal branding Pak Monas, Bupati Simeulue. Informasi profil, visi misi, program prioritas, galeri kegiatan, dan kanal aspirasi masyarakat." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigasi -->
+  <header>
+    <div class="container nav">
+      <a href="#beranda" class="brand">
+        <span class="brand-badge">PM</span>
+        <span>Pak Monas</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">Menu</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil & Visi</a>
+        <a href="#program">Program</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#aspirasi" class="btn btn-primary">Kirim Aspirasi</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="beranda">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Publik Figur &bull; Bupati Simeulue</span>
+          <h1 id="heroTitle">Pak Monas</h1>
+          <p class="hero-subtitle" id="heroSubtitle">
+            [Placeholder Tagline Kepemimpinan: Bersama Membangun Simeulue yang Maju, Sejahtera, Berdaya Saing, dan Berkelanjutan.]
+          </p>
+          <div class="hero-actions">
+            <a href="#profil" class="btn btn-primary">Lihat Profil Lengkap</a>
+            <a href="#galeri" class="btn btn-outline">Dokumentasi Kegiatan</a>
+          </div>
+          <div class="hero-stats" id="heroStats"></div>
+        </div>
+
+        <!-- Tempat Foto Resmi Bupati -->
+        <div class="photo-frame">
+          <div class="photo-box" id="bupatiPhotoBox">
+            <div class="photo-placeholder-icon">👤</div>
+            <strong>[Slot Foto Resmi Bupati]</strong>
+            <p class="photo-hint">
+              Rekomendasi ukuran: 800 &times; 1000 px (rasio 4:5).<br>
+              Ganti URL gambar pada variabel <code>SITE_DATA.fotoUtama</code> di bawah kode.
+            </p>
+          </div>
+          <p class="photo-caption">
+            <strong>Pak Monas</strong> &mdash; Bupati Simeulue [Periode 2025&ndash;2030 / Placeholder]
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profil & Visi Misi -->
+    <section id="profil">
+      <div class="container">
+        <div class="section-head">
+          <h2>Profil, Visi & Misi</h2>
+          <p>Ringkasan biodata singkat, rekam jejak, serta arah pembangunan Kabupaten Simeulue.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="card card-wide">
+            <h3>Tentang Pak Monas</h3>
+            <p id="bioText">
+              [Placeholder Biografi: Tuliskan profil lengkap Pak Monas di sini, mulai dari latar belakang keluarga, riwayat pendidikan, pengalaman organisasi/pengabdian, hingga komitmen beliau dalam memajukan Kabupaten Simeulue.]
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Data Singkat</h3>
+            <ul id="quickBioList"></ul>
+          </article>
+
+          <article class="card">
+            <h3>Visi Utama</h3>
+            <p id="visiText">
+              [Placeholder Visi: Mewujudkan Kabupaten Simeulue yang bermartabat, maju secara ekonomi maritim, berdaya saing, serta ramah investasi dan pariwisata.]
+            </p>
+          </article>
+
+          <article class="card card-wide">
+            <h3>Misi & Arah Kebijakan</h3>
+            <ul id="misiList"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Prioritas -->
+    <section id="program">
+      <div class="container">
+        <div class="section-head">
+          <h2>Program Prioritas</h2>
+          <p>Fokus kerja strategis yang dapat Anda sesuaikan dengan agenda resmi pemerintahan daerah.</p>
+        </div>
+        <div class="program-grid" id="programGrid"></div>
+      </div>
+    </section>
+
+    <!-- Galeri Dokumentasi -->
+    <section id="galeri">
+      <div class="container">
+        <div class="section-head">
+          <h2>Galeri Foto & Kegiatan</h2>
+          <p>Placeholder dokumentasi kunjungan kerja, dialog masyarakat, dan agenda resmi Bupati Simeulue.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Kanal Aspirasi & Kontak -->
+    <section id="aspirasi">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kanal Aspirasi Masyarakat</h2>
+          <p>Sampaikan saran, masukan, atau undangan kegiatan melalui formulir berikut.</p>
+        </div>
+
+        <div class="contact-wrap">
+          <div class="card">
+            <h3>Informasi & Media Sosial Resmi</h3>
+            <p class="contact-note">[Placeholder alamat kantor atau pusat informasi resmi.]</p>
+            <ul id="contactList"></ul>
+          </div>
+
+          <div class="card">
+            <h3>Kirim Pesan / Aspirasi</h3>
+            <form id="aspirasiForm">
+              <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required />
+              </div>
+              <div class="form-group">
+                <label for="kategori">Kategori</label>
+                <select id="kategori">
+                  <option value="Aspirasi Pembangunan">Aspirasi Pembangunan</option>
+                  <option value="Undangan Kegiatan">Undangan Kegiatan</option>
+                  <option value="Media & Publikasi">Media & Publikasi</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pesan">Isi Pesan</label>
+                <textarea id="pesan" rows="4" placeholder="Tuliskan aspirasi atau pesan Anda..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Kirim Aspirasi</button>
+              <div class="alert-success" id="formSuccess">
+                Terima kasih! Pesan simulasi berhasil diterima. Anda dapat menghubungkan form ini ke WhatsApp atau email resmi.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-flex">
+      <div>
+        <strong>Pak Monas &mdash; Bupati Simeulue</strong><br>
+        <span>&copy; <span id="yearNow"></span> Website Personal Branding Resmi (Template Placeholder).</span>
+      </div>
+      <div>
+        <a href="#beranda" class="back-to-top">Kembali ke Atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Data Placeholder Mudah Diedit -->
+  <script>
+    const SITE_DATA = {
+      // Ganti string kosong "" dengan nama file foto Anda di GitHub, misal: "foto-bupati.jpg"
+      fotoUtama: "",
+      namaLengkap: "Pak Monas",
+      jabatan: "Bupati Simeulue",
+      stats: [
+        { angka: "[10+]", label: "Tahun Pengabdian" },
+        { angka: "[10]", label: "Kecamatan Terlayani" },
+        { angka: "[4]", label: "Pilar Program Utama" }
+      ],
+      quickBio: [
+        "Nama: [Nama Lengkap & Gelar]",
+        "Jabatan: Bupati Simeulue",
+        "Domisili: Simeulue, Aceh",
+        "Fokus: [Maritim, Infrastruktur, Pendidikan]"
+      ],
+      misi: [
+        "[Placeholder Misi 1: Meningkatkan kualitas pelayanan publik yang transparan dan cepat.]",
+        "[Placeholder Misi 2: Memperkuat konektivitas dan infrastruktur antar kecamatan.]",
+        "[Placeholder Misi 3: Mengembangkan potensi perikanan, pertanian, dan pariwisata Simeulue.]",
+        "[Placeholder Misi 4: Mendorong kualitas pendidikan, kesehatan, dan kesejahteraan masyarakat.]"
+      ],
+      programs: [
+        {
+          tag: "Infrastruktur",
+          judul: "[Program Jalan & Konektivitas]",
+          deskripsi: "Placeholder deskripsi peningkatan akses jalan, pelabuhan, dan fasilitas umum."
+        },
+        {
+          tag: "Ekonomi",
+          judul: "[Penguatan UMKM & Maritim]",
+          deskripsi: "Placeholder dukungan bagi nelayan, petani, dan pelaku usaha lokal."
+        },
+        {
+          tag: "Pendidikan",
+          judul: "[SDM Unggul Simeulue]",
+          deskripsi: "Placeholder program beasiswa, pelatihan vokasi, dan fasilitas sekolah."
+        },
+        {
+          tag: "Pariwisata",
+          judul: "[Promosi Wisata Bahari]",
+          deskripsi: "Placeholder pengembangan destinasi unggulan dan event daerah."
+        }
+      ],
+      galeri: [
+        { tanggal: "[DD/MM/YYYY]", judul: "Kunjungan Kerja Lapangan", ket: "Slot Foto 1 (16:10)" },
+        { tanggal: "[DD/MM/YYYY]", judul: "Dialog Bersama Masyarakat", ket: "Slot Foto 2 (16:10)" },
+        { tanggal: "[DD/MM/YYYY]", judul: "Agenda Resmi Pemerintahan", ket: "Slot Foto 3 (16:10)" }
+      ],
+      kontak: [
+        "Alamat Kantor: [Placeholder Alamat Kantor Bupati Simeulue]",
+        "Email Resmi: [email@contoh-domain.go.id]",
+        "Instagram: [@placeholder_akun]",
+        "WhatsApp Layanan: [08xx-xxxx-xxxx]"
+      ]
+    };
+
+    // Render Foto Utama jika URL diisi
+    if (SITE_DATA.fotoUtama) {
+      const box = document.getElementById("bupatiPhotoBox");
+      box.innerHTML = `<img src="${SITE_DATA.fotoUtama}" alt="${SITE_DATA.namaLengkap} - ${SITE_DATA.jabatan}" />`;
+    }
+
+    // Render Stats
+    document.getElementById("heroStats").innerHTML = SITE_DATA.stats
+      .map(s => `<div class="stat-card"><strong>${s.angka}</strong><span>${s.label}</span></div>`)
+      .join("");
+
+    // Render List Helper
+    const renderList = (id, items) => {
+      document.getElementById(id).innerHTML = items.map(i => `<li>${i}</li>`).join("");
+    };
+    renderList("quickBioList", SITE_DATA.quickBio);
+    renderList("misiList", SITE_DATA.misi);
+    renderList("contactList", SITE_DATA.kontak);
+
+    // Render Program
+    document.getElementById("programGrid").innerHTML = SITE_DATA.programs
+      .map(p => `
+        <article class="card">
+          <span class="program-tag">${p.tag}</span>
+          <h3>${p.judul}</h3>
+          <p>${p.deskripsi}</p>
+        </article>
+      `).join("");
+
+    // Render Galeri
+    document.getElementById("galleryGrid").innerHTML = SITE_DATA.galeri
+      .map(g => `
+        <article class="gallery-item">
+          <div class="gallery-thumb">📷 [${g.ket}]</div>
+          <div class="gallery-body">
+            <small>${g.tanggal}</small>
+            <h4>${g.judul}</h4>
+          </div>
+        </article>
+      `).join("");
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navLinks.classList.remove("open")));
+
+    // Form Simulasi
+    document.getElementById("aspirasiForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("formSuccess").style.display = "block";
+      e.target.reset();
+    });
+
+    // Tahun Otomatis
+    document.getElementById("yearNow").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
